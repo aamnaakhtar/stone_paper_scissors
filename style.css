@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2 {
+    background-color: #4C4B63;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 400;
+}
+.score-board {
+    display: flex;
+    justify-content: space-evenly;
+}
+.score {
+    width: 100px;
+    height: 100px;
+    background-color: #949396;
+    border-radius: 5px;
+    color: #fff;
+    margin: 10px;
+}
+.score p {
+    text-align: center;
+}
+.score p:nth-child(1) {
+    padding: 8px 0;
+}
+#your-score, #machine-score {
+    font-size: 50px;
+}
+.game-message {
+    background-color: rgb(86, 135, 109);
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+    color: #fff;
+    font-size: 30px;
+}
+.choice {
+    padding: 5px;
+    text-align: center;
+    margin: 10px;
+    color: #000;
+    font-size: 12px;
+}
+#reset {
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+.reset-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#reset:hover {
+    background-color: #949396;
+    color: #fff;
+    cursor: pointer;
+    font-size: 22px;
+}
+.img-container {
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+}
+.image {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px;
+}
+.image:hover {
+    box-shadow: 0 2px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+.hide {
+    visibility: hidden;
+}
